@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard - Student Streams</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Teacher Dashboard</h1>
+      <div id="session-info" class="hidden">
+        <span>Session Code: <strong id="session-code"></strong></span>
+        <span id="student-count">0 students</span>
+      </div>
+    </header>
+
+    <div id="setup" class="center-content">
+      <button id="btn-create" class="btn btn-primary">Create Session</button>
+    </div>
+
+    <div id="grid" class="stream-grid hidden"></div>
+
+    <div id="status" class="status-bar"></div>
+
+    <div id="modal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <span id="modal-name"></span>
+          <button id="modal-close" class="modal-close-btn">&times;</button>
+        </div>
+        <video id="modal-video" autoplay playsinline muted></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/mediasoup-client-bundle.js"></script>
+  <script src="/js/teacher.js"></script>
+</body>
+</html>

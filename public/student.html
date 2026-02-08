@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student - Student Streams</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container center-content">
+    <h1>Join Session</h1>
+
+    <div id="join-form">
+      <input type="text" id="input-code" placeholder="4-digit code" maxlength="4" pattern="\d{4}" autocomplete="off">
+      <input type="text" id="input-name" placeholder="Your name" maxlength="30" autocomplete="off">
+      <button id="btn-join" class="btn btn-primary">Join</button>
+    </div>
+
+    <div id="source-select" class="hidden">
+      <p>Choose what to share:</p>
+      <div class="role-select">
+        <button id="btn-screen" class="btn btn-primary">Share Screen</button>
+        <button id="btn-camera" class="btn btn-secondary">Share Camera</button>
+      </div>
+    </div>
+
+    <div id="preview-container" class="hidden">
+      <p id="sharing-label">Sharing...</p>
+      <video id="preview" autoplay playsinline muted></video>
+    </div>
+
+    <div id="status" class="status-bar"></div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/mediasoup-client-bundle.js"></script>
+  <script src="/js/student.js"></script>
+</body>
+</html>

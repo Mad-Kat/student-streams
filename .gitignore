@@ -1,0 +1,3 @@
+node_modules/
+certs/
+public/js/mediasoup-client-bundle.js

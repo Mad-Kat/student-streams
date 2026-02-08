@@ -1,0 +1,22 @@
+{
+  "name": "student-streams",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live screen/camera sharing for education proctoring (viewit.ch POC)",
+  "scripts": {
+    "start": "node server.js",
+    "start:https": "HTTPS=1 node server.js",
+    "build-client": "node scripts/build-client.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mediasoup": "^3.13.24",
+    "mediasoup-client": "^3.7.8",
+    "socket.io": "^4.7.4",
+    "socket.io-client": "^4.7.4"
+  },
+  "devDependencies": {
+    "browserify": "^17.0.0",
+    "esbuild": "^0.27.3"
+  }
+}
